@@ -1,0 +1,11 @@
+{
+  "database_url": "postgresql://localhost/emeritus",
+  "api_port": 8000,
+  "debug": true,
+  "allowed_origins": ["http://localhost:3000", "https://app.example.com"],
+  "features": {
+    "sso_enabled": true,
+    "lti_enabled": true,
+    "scim_enabled": false
+  }
+}

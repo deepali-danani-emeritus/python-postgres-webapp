@@ -1,0 +1,6 @@
+name,age,email,role,department
+Alice,30,alice@company.com,admin,IT
+Bob,25,bob@company.com,user,HR
+Charlie,35,charlie@company.com,manager,Finance
+David,28,david@company.com,user,IT
+Eve,32,eve@company.com,user,Marketing

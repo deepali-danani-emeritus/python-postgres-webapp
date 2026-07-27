@@ -1,0 +1,16 @@
+{
+  "id": "proc-123",
+  "organization_id": "org-456",
+  "bucket_id": "bucket-pro",
+  "quantity": 1000,
+  "status": "submitted",
+  "requested_by": "alice@company.com",
+  "integration_config": {
+    "sso_enabled": true,
+    "sso_provider": "azure_ad",
+    "lms_type": "cornerstone",
+    "lti_enabled": true,
+    "scim_enabled": true
+  },
+  "submitted_at": "2024-01-15T10:30:00"
+}
